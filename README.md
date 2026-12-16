@@ -1,4 +1,4 @@
-# 🐍 Snake Game (Змейка)
+# Snake Game
 ## Реализация классической игры "Змейка" с современным интерфейсом на Python.
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue)](https://python.org)
 [![Tkinter](https://img.shields.io/badge/Tkinter-GUI-green)](https://docs.python.org/3/library/tkinter.html)
@@ -13,7 +13,7 @@
 [![Loguru](https://img.shields.io/badge/Loguru-Logging-teal)](https://loguru.readthedocs.io/)
 [![MIT License](https://img.shields.io/badge/MIT-MIT-teal)](https://opensource.org/licenses/MIT/)
 
-## 📸 Скриншоты
+## Скриншоты
 
 ### Игровой процесс
 <img src="screenshots/app_video.gif" alt="App video demo" width="1024" height="755">
@@ -65,7 +65,7 @@ snake-game/
 ├── 📄 .gitignore  # Исключения для Git
 └── 📄 README.md   # Документация
 </pre>
-## 🎮 Геймплей
+## Геймплей
 
 - **Управление**: стрелки клавиатуры (← ↑ → ↓)
 - **Цель**: набрать максимальное количество очков, поедая еду
@@ -73,7 +73,7 @@ snake-game/
 - **Поражение**: столкновение со стеной или собственным хвостом
 - **Счет**: отображается в верхней части экрана
 
-## 🚀 Быстрый старт
+## Быстрый старт
 
 ### Предварительные требования
 - Python 3.12
